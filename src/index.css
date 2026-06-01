@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette mirroring Quimigrate.com light green + crisp, safe legal aesthetics */
+  --color-brand-light: #f4faf6;      /* Super light airy sage-green tint */
+  --color-brand-accent: #e1f4e9;     /* Light sage-green for containers and hover states */
+  --color-brand-mint: #65b884;       /* Balanced natural mint green */
+  --color-brand-emerald: #10b981;
+  --color-brand-primary: #1e4d34;    /* Strong, majestic deep forest green for primary typography and buttons */
+  --color-brand-dark: #12241a;       /* Sophisticated ultra-dark slate forest green for deep contrast text */
+  --color-brand-secondary: #4a5d52;  /* Mid-tone slate green for readable secondary copywriting */
+}
+
+/* Base resets & styling to support an airy, premium look */
+body {
+  font-family: var(--font-sans);
+  background-color: #fafdfa; /* Airy off-white to green gradient baseline */
+  color: var(--color-brand-dark);
+  overflow-x: hidden;
+}
+
+/* Animations for delightful high-end layout transitions */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

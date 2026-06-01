@@ -1,0 +1,6 @@
+{
+  "name": "Quimigrate.AI",
+  "description": "AI-powered immigration form assistant micro-site containing landing views and legal intake workflows with deep customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
